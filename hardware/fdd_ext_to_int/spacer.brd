@@ -1,0 +1,391 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE eagle SYSTEM "eagle.dtd">
+<eagle version="6.2">
+<drawing>
+<settings>
+<setting alwaysvectorfont="no"/>
+<setting verticaltext="up"/>
+</settings>
+<grid distance="0.1" unitdist="mm" unit="mm" style="dots" multiple="1" display="yes" altdistance="0.05" altunitdist="mm" altunit="mm"/>
+<layers>
+<layer number="1" name="Top" color="4" fill="1" visible="yes" active="yes"/>
+<layer number="2" name="Route2" color="1" fill="3" visible="no" active="no"/>
+<layer number="3" name="Route3" color="4" fill="3" visible="no" active="no"/>
+<layer number="4" name="Route4" color="1" fill="4" visible="no" active="no"/>
+<layer number="5" name="Route5" color="4" fill="4" visible="no" active="no"/>
+<layer number="6" name="Route6" color="1" fill="8" visible="no" active="no"/>
+<layer number="7" name="Route7" color="4" fill="8" visible="no" active="no"/>
+<layer number="8" name="Route8" color="1" fill="2" visible="no" active="no"/>
+<layer number="9" name="Route9" color="4" fill="2" visible="no" active="no"/>
+<layer number="10" name="Route10" color="1" fill="7" visible="no" active="no"/>
+<layer number="11" name="Route11" color="4" fill="7" visible="no" active="no"/>
+<layer number="12" name="Route12" color="1" fill="5" visible="no" active="no"/>
+<layer number="13" name="Route13" color="4" fill="5" visible="no" active="no"/>
+<layer number="14" name="Route14" color="1" fill="6" visible="no" active="no"/>
+<layer number="15" name="Route15" color="4" fill="6" visible="no" active="no"/>
+<layer number="16" name="Bottom" color="1" fill="1" visible="yes" active="yes"/>
+<layer number="17" name="Pads" color="2" fill="1" visible="yes" active="yes"/>
+<layer number="18" name="Vias" color="2" fill="1" visible="yes" active="yes"/>
+<layer number="19" name="Unrouted" color="6" fill="1" visible="yes" active="yes"/>
+<layer number="20" name="Dimension" color="15" fill="1" visible="yes" active="yes"/>
+<layer number="21" name="tPlace" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="22" name="bPlace" color="7" fill="1" visible="no" active="yes"/>
+<layer number="23" name="tOrigins" color="15" fill="1" visible="yes" active="yes"/>
+<layer number="24" name="bOrigins" color="15" fill="1" visible="no" active="yes"/>
+<layer number="25" name="tNames" color="7" fill="1" visible="no" active="yes"/>
+<layer number="26" name="bNames" color="7" fill="1" visible="no" active="yes"/>
+<layer number="27" name="tValues" color="7" fill="1" visible="no" active="yes"/>
+<layer number="28" name="bValues" color="7" fill="1" visible="no" active="yes"/>
+<layer number="29" name="tStop" color="7" fill="3" visible="no" active="yes"/>
+<layer number="30" name="bStop" color="7" fill="6" visible="no" active="yes"/>
+<layer number="31" name="tCream" color="7" fill="4" visible="no" active="yes"/>
+<layer number="32" name="bCream" color="7" fill="5" visible="no" active="yes"/>
+<layer number="33" name="tFinish" color="6" fill="3" visible="no" active="yes"/>
+<layer number="34" name="bFinish" color="6" fill="6" visible="no" active="yes"/>
+<layer number="35" name="tGlue" color="7" fill="4" visible="no" active="yes"/>
+<layer number="36" name="bGlue" color="7" fill="5" visible="no" active="yes"/>
+<layer number="37" name="tTest" color="7" fill="1" visible="no" active="yes"/>
+<layer number="38" name="bTest" color="7" fill="1" visible="no" active="yes"/>
+<layer number="39" name="tKeepout" color="4" fill="11" visible="no" active="yes"/>
+<layer number="40" name="bKeepout" color="1" fill="11" visible="no" active="yes"/>
+<layer number="41" name="tRestrict" color="4" fill="10" visible="no" active="yes"/>
+<layer number="42" name="bRestrict" color="1" fill="10" visible="no" active="yes"/>
+<layer number="43" name="vRestrict" color="2" fill="10" visible="no" active="yes"/>
+<layer number="44" name="Drills" color="7" fill="1" visible="no" active="yes"/>
+<layer number="45" name="Holes" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="46" name="Milling" color="3" fill="1" visible="no" active="yes"/>
+<layer number="47" name="Measures" color="7" fill="1" visible="no" active="yes"/>
+<layer number="48" name="Document" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="49" name="Reference" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="51" name="tDocu" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="52" name="bDocu" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="91" name="Nets" color="2" fill="1" visible="no" active="no"/>
+<layer number="92" name="Busses" color="1" fill="1" visible="no" active="no"/>
+<layer number="93" name="Pins" color="2" fill="1" visible="no" active="no"/>
+<layer number="94" name="Symbols" color="4" fill="1" visible="no" active="no"/>
+<layer number="95" name="Names" color="7" fill="1" visible="no" active="no"/>
+<layer number="96" name="Values" color="7" fill="1" visible="no" active="no"/>
+<layer number="97" name="Info" color="7" fill="1" visible="no" active="no"/>
+<layer number="98" name="Guide" color="6" fill="1" visible="no" active="no"/>
+</layers>
+<board>
+<plain>
+<circle x="52.96" y="30.61" radius="6.88366875" width="0.2" layer="20"/>
+<circle x="49.55" y="34.9" radius="0.79056875" width="0.05" layer="20"/>
+<circle x="48.055" y="32" radius="0.79056875" width="0.05" layer="20"/>
+<circle x="50.855" y="31.5" radius="0.79056875" width="0.05" layer="20"/>
+<circle x="55.155" y="31.5" radius="0.79056875" width="0.05" layer="20"/>
+<circle x="56.555" y="34.9" radius="0.79056875" width="0.05" layer="20"/>
+<circle x="57.855" y="32" radius="0.79056875" width="0.05" layer="20"/>
+<circle x="58.055" y="29.6" radius="0.79056875" width="0.05" layer="20"/>
+<circle x="57.055" y="27.3" radius="0.79056875" width="0.05" layer="20"/>
+<circle x="55.255" y="25.7" radius="0.79056875" width="0.05" layer="20"/>
+<circle x="52.905" y="25.1" radius="0.79056875" width="0.05" layer="20"/>
+<circle x="50.455" y="25.7" radius="0.79056875" width="0.05" layer="20"/>
+<circle x="48.755" y="27.4" radius="0.79056875" width="0.05" layer="20"/>
+<circle x="47.855" y="29.6" radius="0.79056875" width="0.05" layer="20"/>
+<circle x="52.905" y="29.4" radius="0.79056875" width="0.05" layer="20"/>
+<text x="49.3" y="34.5" size="0.8128" layer="20" font="vector">1</text>
+<text x="47.8" y="31.6" size="0.8128" layer="20" font="vector">2</text>
+<text x="47.6" y="29.2" size="0.8128" layer="20" font="vector">3</text>
+<text x="48.4" y="27" size="0.8128" layer="20" font="vector">4</text>
+<text x="50.2" y="25.3" size="0.8128" layer="20" font="vector">5</text>
+<text x="52.6" y="24.7" size="0.8128" layer="20" font="vector">6</text>
+<text x="55" y="25.3" size="0.8128" layer="20" font="vector">7</text>
+<text x="56.8" y="26.9" size="0.8128" layer="20" font="vector">8</text>
+<text x="57.8" y="29.2" size="0.8128" layer="20" font="vector">9</text>
+<text x="57.2" y="31.6" size="0.8128" layer="20" font="vector">10</text>
+<text x="55.9" y="34.5" size="0.8128" layer="20" font="vector">11</text>
+<text x="50.2" y="31.1" size="0.8128" layer="20" font="vector">12</text>
+<text x="54.5" y="31.1" size="0.8128" layer="20" font="vector">13</text>
+<text x="52.3" y="29" size="0.8128" layer="20" font="vector">14</text>
+<wire x1="52.6" y1="30.45" x2="53.2" y2="30.45" width="0.05" layer="20"/>
+<wire x1="52.9" y1="30.8" x2="52.9" y2="30.25" width="0.05" layer="20"/>
+<dimension x1="60.8" y1="30.45" x2="60.85" y2="29.4" x3="89.55" y3="29.925" layer="1" dtype="vertical"/>
+<dimension x1="60.8" y1="30.45" x2="60.8" y2="27.3" x3="83.65" y3="28.875" layer="1" dtype="vertical"/>
+<dimension x1="60.8" y1="30.45" x2="60.8" y2="29.6" x3="95.1" y3="30.025" layer="1" dtype="vertical"/>
+<dimension x1="60.8" y1="30.45" x2="60.8" y2="25.7" x3="77.75" y3="28.075" layer="1" dtype="vertical"/>
+<dimension x1="60.8" y1="30.45" x2="60.8" y2="25.1" x3="71.7" y3="27.775" layer="1" dtype="vertical"/>
+<dimension x1="45.25" y1="30.45" x2="45.35" y2="34.9" x3="44.35" y3="32.675" layer="1" dtype="vertical"/>
+<dimension x1="45.25" y1="30.45" x2="45.25" y2="32" x3="39.2" y3="31.225" layer="1" dtype="vertical"/>
+<dimension x1="45.25" y1="30.45" x2="45.25" y2="31.45" x3="33.8" y3="30.95" layer="1" dtype="vertical"/>
+<circle x="53.16" y="89.36" radius="6.88366875" width="0.2" layer="20"/>
+<circle x="49.75" y="93.65" radius="0.79056875" width="0.05" layer="20"/>
+<circle x="48.255" y="90.75" radius="0.79056875" width="0.05" layer="20"/>
+<circle x="51.055" y="90.25" radius="0.79056875" width="0.05" layer="20"/>
+<circle x="55.355" y="90.25" radius="0.79056875" width="0.05" layer="20"/>
+<circle x="56.755" y="93.65" radius="0.79056875" width="0.05" layer="20"/>
+<circle x="58.055" y="90.75" radius="0.79056875" width="0.05" layer="20"/>
+<circle x="58.255" y="88.35" radius="0.79056875" width="0.05" layer="20"/>
+<circle x="57.255" y="86.05" radius="0.79056875" width="0.05" layer="20"/>
+<circle x="55.455" y="84.45" radius="0.79056875" width="0.05" layer="20"/>
+<circle x="53.105" y="83.85" radius="0.79056875" width="0.05" layer="20"/>
+<circle x="50.655" y="84.45" radius="0.79056875" width="0.05" layer="20"/>
+<circle x="48.955" y="86.15" radius="0.79056875" width="0.05" layer="20"/>
+<circle x="48.055" y="88.35" radius="0.79056875" width="0.05" layer="20"/>
+<circle x="53.105" y="88.15" radius="0.79056875" width="0.05" layer="20"/>
+<text x="49.5" y="93.25" size="0.8128" layer="20" font="vector">1</text>
+<text x="48" y="90.35" size="0.8128" layer="20" font="vector">2</text>
+<text x="47.8" y="87.95" size="0.8128" layer="20" font="vector">3</text>
+<text x="48.6" y="85.75" size="0.8128" layer="20" font="vector">4</text>
+<text x="50.4" y="84.05" size="0.8128" layer="20" font="vector">5</text>
+<text x="52.8" y="83.45" size="0.8128" layer="20" font="vector">6</text>
+<text x="55.2" y="84.05" size="0.8128" layer="20" font="vector">7</text>
+<text x="57" y="85.65" size="0.8128" layer="20" font="vector">8</text>
+<text x="58" y="87.95" size="0.8128" layer="20" font="vector">9</text>
+<text x="57.4" y="90.35" size="0.8128" layer="20" font="vector">10</text>
+<text x="56.1" y="93.25" size="0.8128" layer="20" font="vector">11</text>
+<text x="50.4" y="89.85" size="0.8128" layer="20" font="vector">12</text>
+<text x="54.7" y="89.85" size="0.8128" layer="20" font="vector">13</text>
+<text x="52.5" y="87.75" size="0.8128" layer="20" font="vector">14</text>
+<wire x1="52.8" y1="89.2" x2="53.4" y2="89.2" width="0.05" layer="20"/>
+<wire x1="53.1" y1="89.55" x2="53.1" y2="89" width="0.05" layer="20"/>
+<dimension x1="53.1" y1="97.15" x2="48.25" y2="97.15" x3="50.675" y3="98.45" layer="1" dtype="horizontal"/>
+<dimension x1="53.1" y1="97.15" x2="49.75" y2="97.15" x3="51.425" y3="103.9" layer="1" dtype="horizontal"/>
+<dimension x1="53.1" y1="81.55" x2="48.05" y2="81.5" x3="50.575" y3="76.75" layer="1" dtype="horizontal"/>
+<dimension x1="53.1" y1="81.55" x2="48.95" y2="81.55" x3="51.025" y3="70.9" layer="1" dtype="horizontal"/>
+<dimension x1="53.1" y1="81.55" x2="50.65" y2="81.55" x3="51.875" y3="65.5" layer="1" dtype="horizontal"/>
+<dimension x1="53.1" y1="81.55" x2="51.05" y2="81.55" x3="52.075" y3="60" layer="1" dtype="horizontal"/>
+<dimension x1="53.1789125" y1="96.24364375" x2="53.1410875" y2="82.47635625" x3="75" y3="89.29999375" layer="1" dtype="diameter"/>
+</plain>
+<libraries>
+</libraries>
+<attributes>
+</attributes>
+<variantdefs>
+</variantdefs>
+<classes>
+<class number="0" name="default" width="0" drill="0">
+</class>
+</classes>
+<designrules>
+<description language="de">&lt;b&gt;EAGLE Design Rules&lt;/b&gt;
+&lt;p&gt;
+Die Standard-Design-Rules sind so gewählt, dass sie für 
+die meisten Anwendungen passen. Sollte ihre Platine 
+besondere Anforderungen haben, treffen Sie die erforderlichen
+Einstellungen hier und speichern die Design Rules unter 
+einem neuen Namen ab.</description>
+<description language="en">&lt;b&gt;EAGLE Design Rules&lt;/b&gt;
+&lt;p&gt;
+The default Design Rules have been set to cover
+a wide range of applications. Your particular design
+may have different requirements, so please make the
+necessary adjustments and save your customized
+design rules under a new name.</description>
+<param name="layerSetup" value="(1*16)"/>
+<param name="mtCopper" value="0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm"/>
+<param name="mtIsolate" value="1.5mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm"/>
+<param name="mdWireWire" value="8mil"/>
+<param name="mdWirePad" value="8mil"/>
+<param name="mdWireVia" value="8mil"/>
+<param name="mdPadPad" value="8mil"/>
+<param name="mdPadVia" value="8mil"/>
+<param name="mdViaVia" value="8mil"/>
+<param name="mdSmdPad" value="8mil"/>
+<param name="mdSmdVia" value="8mil"/>
+<param name="mdSmdSmd" value="8mil"/>
+<param name="mdViaViaSameLayer" value="8mil"/>
+<param name="mnLayersViaInSmd" value="2"/>
+<param name="mdCopperDimension" value="40mil"/>
+<param name="mdDrill" value="8mil"/>
+<param name="mdSmdStop" value="0mil"/>
+<param name="msWidth" value="10mil"/>
+<param name="msDrill" value="24mil"/>
+<param name="msMicroVia" value="9.99mm"/>
+<param name="msBlindViaRatio" value="0.5"/>
+<param name="rvPadTop" value="0.25"/>
+<param name="rvPadInner" value="0.25"/>
+<param name="rvPadBottom" value="0.25"/>
+<param name="rvViaOuter" value="0.25"/>
+<param name="rvViaInner" value="0.25"/>
+<param name="rvMicroViaOuter" value="0.25"/>
+<param name="rvMicroViaInner" value="0.25"/>
+<param name="rlMinPadTop" value="10mil"/>
+<param name="rlMaxPadTop" value="20mil"/>
+<param name="rlMinPadInner" value="10mil"/>
+<param name="rlMaxPadInner" value="20mil"/>
+<param name="rlMinPadBottom" value="10mil"/>
+<param name="rlMaxPadBottom" value="20mil"/>
+<param name="rlMinViaOuter" value="8mil"/>
+<param name="rlMaxViaOuter" value="20mil"/>
+<param name="rlMinViaInner" value="8mil"/>
+<param name="rlMaxViaInner" value="20mil"/>
+<param name="rlMinMicroViaOuter" value="4mil"/>
+<param name="rlMaxMicroViaOuter" value="20mil"/>
+<param name="rlMinMicroViaInner" value="4mil"/>
+<param name="rlMaxMicroViaInner" value="20mil"/>
+<param name="psTop" value="-1"/>
+<param name="psBottom" value="-1"/>
+<param name="psFirst" value="-1"/>
+<param name="psElongationLong" value="100"/>
+<param name="psElongationOffset" value="100"/>
+<param name="mvStopFrame" value="1"/>
+<param name="mvCreamFrame" value="0"/>
+<param name="mlMinStopFrame" value="4mil"/>
+<param name="mlMaxStopFrame" value="4mil"/>
+<param name="mlMinCreamFrame" value="0mil"/>
+<param name="mlMaxCreamFrame" value="0mil"/>
+<param name="mlViaStopLimit" value="0mil"/>
+<param name="srRoundness" value="0"/>
+<param name="srMinRoundness" value="0mil"/>
+<param name="srMaxRoundness" value="0mil"/>
+<param name="slThermalIsolate" value="10mil"/>
+<param name="slThermalsForVias" value="0"/>
+<param name="dpMaxLengthDifference" value="10mm"/>
+<param name="dpGapFactor" value="2.5"/>
+<param name="checkGrid" value="0"/>
+<param name="checkAngle" value="0"/>
+<param name="checkFont" value="1"/>
+<param name="checkRestrict" value="1"/>
+<param name="useDiameter" value="13"/>
+<param name="maxErrors" value="50"/>
+</designrules>
+<autorouter>
+<pass name="Default">
+<param name="RoutingGrid" value="50mil"/>
+<param name="tpViaShape" value="round"/>
+<param name="PrefDir.1" value="|"/>
+<param name="PrefDir.2" value="0"/>
+<param name="PrefDir.3" value="0"/>
+<param name="PrefDir.4" value="0"/>
+<param name="PrefDir.5" value="0"/>
+<param name="PrefDir.6" value="0"/>
+<param name="PrefDir.7" value="0"/>
+<param name="PrefDir.8" value="0"/>
+<param name="PrefDir.9" value="0"/>
+<param name="PrefDir.10" value="0"/>
+<param name="PrefDir.11" value="0"/>
+<param name="PrefDir.12" value="0"/>
+<param name="PrefDir.13" value="0"/>
+<param name="PrefDir.14" value="0"/>
+<param name="PrefDir.15" value="0"/>
+<param name="PrefDir.16" value="-"/>
+<param name="cfVia" value="8"/>
+<param name="cfNonPref" value="5"/>
+<param name="cfChangeDir" value="2"/>
+<param name="cfOrthStep" value="2"/>
+<param name="cfDiagStep" value="3"/>
+<param name="cfExtdStep" value="0"/>
+<param name="cfBonusStep" value="1"/>
+<param name="cfMalusStep" value="1"/>
+<param name="cfPadImpact" value="4"/>
+<param name="cfSmdImpact" value="4"/>
+<param name="cfBusImpact" value="0"/>
+<param name="cfHugging" value="3"/>
+<param name="cfAvoid" value="4"/>
+<param name="cfPolygon" value="10"/>
+<param name="cfBase.1" value="0"/>
+<param name="cfBase.2" value="1"/>
+<param name="cfBase.3" value="1"/>
+<param name="cfBase.4" value="1"/>
+<param name="cfBase.5" value="1"/>
+<param name="cfBase.6" value="1"/>
+<param name="cfBase.7" value="1"/>
+<param name="cfBase.8" value="1"/>
+<param name="cfBase.9" value="1"/>
+<param name="cfBase.10" value="1"/>
+<param name="cfBase.11" value="1"/>
+<param name="cfBase.12" value="1"/>
+<param name="cfBase.13" value="1"/>
+<param name="cfBase.14" value="1"/>
+<param name="cfBase.15" value="1"/>
+<param name="cfBase.16" value="0"/>
+<param name="mnVias" value="20"/>
+<param name="mnSegments" value="9999"/>
+<param name="mnExtdSteps" value="9999"/>
+<param name="mnRipupLevel" value="10"/>
+<param name="mnRipupSteps" value="100"/>
+<param name="mnRipupTotal" value="100"/>
+</pass>
+<pass name="Follow-me" refer="Default" active="yes">
+</pass>
+<pass name="Busses" refer="Default" active="yes">
+<param name="cfNonPref" value="4"/>
+<param name="cfBusImpact" value="4"/>
+<param name="cfHugging" value="0"/>
+<param name="mnVias" value="0"/>
+</pass>
+<pass name="Route" refer="Default" active="yes">
+</pass>
+<pass name="Optimize1" refer="Default" active="yes">
+<param name="cfVia" value="99"/>
+<param name="cfExtdStep" value="10"/>
+<param name="cfHugging" value="1"/>
+<param name="mnExtdSteps" value="1"/>
+<param name="mnRipupLevel" value="0"/>
+</pass>
+<pass name="Optimize2" refer="Optimize1" active="yes">
+<param name="cfNonPref" value="0"/>
+<param name="cfChangeDir" value="6"/>
+<param name="cfExtdStep" value="0"/>
+<param name="cfBonusStep" value="2"/>
+<param name="cfMalusStep" value="2"/>
+<param name="cfPadImpact" value="2"/>
+<param name="cfSmdImpact" value="2"/>
+<param name="cfHugging" value="0"/>
+</pass>
+<pass name="Optimize3" refer="Optimize2" active="yes">
+<param name="cfChangeDir" value="8"/>
+<param name="cfPadImpact" value="0"/>
+<param name="cfSmdImpact" value="0"/>
+</pass>
+<pass name="Optimize4" refer="Optimize3" active="yes">
+<param name="cfChangeDir" value="25"/>
+</pass>
+</autorouter>
+<elements>
+</elements>
+<signals>
+<signal name="S$1">
+<wire x1="45.25" y1="30.45" x2="60.8" y2="30.45" width="0.01" layer="1"/>
+</signal>
+<signal name="S$2">
+<wire x1="45.2" y1="31.45" x2="56.1" y2="31.45" width="0.01" layer="1"/>
+</signal>
+<signal name="S$3">
+<wire x1="45.2" y1="32" x2="58.95" y2="32" width="0.01" layer="1"/>
+</signal>
+<signal name="S$4">
+<wire x1="46.7" y1="29.6" x2="60.8" y2="29.6" width="0.01" layer="1"/>
+</signal>
+<signal name="S$5">
+<wire x1="47.8" y1="27.3" x2="60.8" y2="27.3" width="0.01" layer="1"/>
+</signal>
+<signal name="S$6">
+<wire x1="49.65" y1="25.7" x2="60.8" y2="25.7" width="0.01" layer="1"/>
+</signal>
+<signal name="S$7">
+<wire x1="53.7" y1="25.1" x2="60.8" y2="25.1" width="0.01" layer="1"/>
+</signal>
+<signal name="S$8">
+<wire x1="45.3" y1="34.9" x2="57.7" y2="34.9" width="0.01" layer="1"/>
+</signal>
+<signal name="S$9">
+<wire x1="53.7" y1="29.4" x2="60.8" y2="29.4" width="0.01" layer="1"/>
+</signal>
+<signal name="S$10">
+<wire x1="53.1" y1="97.15" x2="53.1" y2="81.55" width="0.01" layer="1"/>
+</signal>
+<signal name="S$11">
+<wire x1="51.05" y1="89.45" x2="51.05" y2="81.55" width="0.01" layer="1"/>
+</signal>
+<signal name="S$12">
+<wire x1="50.65" y1="83.65" x2="50.65" y2="81.55" width="0.01" layer="1"/>
+</signal>
+<signal name="S$13">
+<wire x1="48.95" y1="85.35" x2="48.95" y2="81.55" width="0.01" layer="1"/>
+</signal>
+<signal name="S$14">
+<wire x1="48.05" y1="87.55" x2="48.05" y2="81.5" width="0.01" layer="1"/>
+</signal>
+<signal name="S$15">
+<wire x1="49.75" y1="94.45" x2="49.75" y2="97.15" width="0.01" layer="1"/>
+</signal>
+<signal name="S$16">
+<wire x1="48.25" y1="91.55" x2="48.25" y2="97.15" width="0.01" layer="1"/>
+</signal>
+</signals>
+</board>
+</drawing>
+</eagle>
