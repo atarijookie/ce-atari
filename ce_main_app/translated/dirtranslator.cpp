@@ -11,6 +11,7 @@
 #include <errno.h>
 
 #include <sys/ioctl.h>
+#include <sys/vfs.h>
 #include <linux/msdos_fs.h>
 
 #include "global.h"
@@ -24,6 +25,32 @@
 #define GEMDOS_FILE_MAXSIZE (2147483647)
 // TOS 1.x cannot display size with more than 8 digits
 //#define GEMDOS_FILE_MAXSIZE (100*1000*1000-1)
+
+#ifndef MSDOS_SUPER_MAGIC
+#define MSDOS_SUPER_MAGIC   0x4d44
+#endif
+#ifndef EXFAT_SUPER_MAGIC
+#define EXFAT_SUPER_MAGIC   0x2011BAB0
+#endif
+
+// Is this host folder on FAT or exFAT? The DOS attributes (read only, hidden, system) only exist there
+// (exFAT answers the same ioctl in recent kernels).
+// On a network share (CIFS, NFS) asking for them means opening every file, one network round trip each:
+// Fsfirst() on a folder of 80 files then takes 0.5 s, long enough for the ST to give up ("folder not found").
+static bool hostPathIsFat(const std::string &path)
+{
+    static std::string lastPath;
+    static bool lastIsFat = true;
+
+    if(path != lastPath) {
+        struct statfs sfs;
+        lastIsFat = (statfs(path.c_str(), &sfs) != 0) || (sfs.f_type == MSDOS_SUPER_MAGIC) ||
+                    (sfs.f_type == (typeof(sfs.f_type)) EXFAT_SUPER_MAGIC);   // unknown: as before
+        lastPath  = path;
+    }
+
+    return lastIsFat;
+}
 
 DirTranslator::DirTranslator()
 {
@@ -367,8 +394,8 @@ void DirTranslator::appendFoundToFindStorage(std::string &hostPath, const char *
         return; // not matching? quit
     }
 
-    // get MS-DOS VFAT attributes
-    {
+    // get MS-DOS VFAT attributes (only on FAT, see hostPathIsFat())
+    if(hostPathIsFat(hostPath)) {
         int fd = open(fullEntryPath.c_str(), O_RDONLY);
         if(fd >= 0) {
             __u32 dosattrs = 0;
