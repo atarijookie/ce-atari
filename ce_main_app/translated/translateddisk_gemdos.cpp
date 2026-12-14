@@ -321,6 +321,12 @@ void TranslatedDisk::onFsnext(BYTE *cmd)
 
     int dtaRemaining = fs->count - dirIndex;                    // calculate how many we have until the end
 
+    if(dirIndex < 0 || dtaRemaining < 0) {                      // index past the end (e.g. findStorage reused by another Fsfirst()) - would copy a negative size and crash
+        Debug::out(LOG_ERROR, "TranslatedDisk::onFsnext(%08x) - dirIndex %d out of range (count %d)", dta, dirIndex, fs->count);
+        dataTrans->setStatus(ENMFIL);                           // no more files!
+        return;
+    }
+
     if(dtaRemaining == 0) {                                     // nothing more to transfer?
         Debug::out(LOG_DEBUG, "TranslatedDisk::onFsnext(%08x) - no more DTA remaining", dta);
 
