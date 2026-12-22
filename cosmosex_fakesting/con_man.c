@@ -199,12 +199,11 @@ NDB *CNget_NDB(int16 handle)
 
     //-----------------
     // then try to allocate the RAM for NDB
-    DWORD readCount, freeSize;
-    freeSize    = KRgetfree_internal(TRUE);                                     // get size of largest free block
-    readCount   = (nexdNdbSizeBytes < freeSize) ? nexdNdbSizeBytes : freeSize;  // Do we have less data to read, then what we can KRmalloc()? If yes, read all, otherwise read just what we can KRmalloc()
+    DWORD readCount = nexdNdbSizeBytes;
+    DWORD allocCount = (readCount + 15) & 0xfffffff0;                       // host pads the data to multiple of 16 and DMA writes all of it, so the buffer must have space for the padding, too
 
     // allocate buffer for structure and the data
-    BYTE *bfr = KRmalloc_internal(readCount);                               // try to malloc() RAM for data
+    BYTE *bfr = KRmalloc_internal(allocCount);                              // try to malloc() RAM for data - if it fails, the data stays in host and can be read later
 
     if(bfr == NULL) {                                                       // malloc() failed, return NULL
         return (NDB *) NULL;
