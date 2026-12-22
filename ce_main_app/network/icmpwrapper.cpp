@@ -234,7 +234,7 @@ BYTE IcmpWrapper::send(DWORD destinIP, int icmpType, int icmpCode, WORD length, 
             fprintf(f, "0 0\n");
             fclose(f);
         }
-        int rawFd = socket(AF_INET, SOCK_DGRAM, IPPROTO_ICMP);
+        int rawFd = socket(AF_INET, SOCK_DGRAM | SOCK_CLOEXEC, IPPROTO_ICMP);
         
         if(rawFd == -1) {                                           // failed to create RAW socket? 
             Debug::out(LOG_DEBUG, "IcmpWrapper::send() - failed to create RAW socket : %s", strerror(errno));
