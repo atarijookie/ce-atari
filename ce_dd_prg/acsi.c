@@ -4,6 +4,10 @@
 
 #include "hdd_if.h"
 #include "stdlib.h"
+#include "find_ce.h"
+
+extern BYTE machine;
+void clearCache030(void);
 
 // --------------------------------------
 void acsi_cmd(BYTE ReadNotWrite, BYTE *cmd, BYTE cmdLength, BYTE *buffer, WORD sectorCount)
@@ -89,6 +93,11 @@ void acsi_cmd(BYTE ReadNotWrite, BYTE *cmd, BYTE cmdLength, BYTE *buffer, WORD s
     *dmaAddrMode = wr2;                         // start DMA transfer
 
     endcmd(wr2 | NO_DMA | HDC | A0);            // wait for DMA completion
+
+    if(ReadNotWrite==1 && machine == MACHINE_TT) {  // DMA wrote to ST RAM behind CPU's back? drop the old data from 68030 data cache
+        clearCache030();
+    }
+
 	hdone();                                    // restore DMA device to normal
 }
 
