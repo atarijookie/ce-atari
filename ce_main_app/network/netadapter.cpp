@@ -249,9 +249,9 @@ void NetAdapter::conOpen_listen(int slot, bool tcpNotUdp, WORD localPort, DWORD 
     int fd;
 
     if(tcpNotUdp) {     // TCP connection
-        fd = socket(AF_INET, SOCK_STREAM, 0);
+        fd = socket(AF_INET, SOCK_STREAM | SOCK_CLOEXEC, 0);
     } else {            // UDP connection
-        fd = socket(AF_INET, SOCK_DGRAM, 0);
+        fd = socket(AF_INET, SOCK_DGRAM | SOCK_CLOEXEC, 0);
     }
 
     if(fd < 0) {        // failed? quit
@@ -349,9 +349,9 @@ void NetAdapter::conOpen_connect(int slot, bool tcpNotUdp, WORD localPort, DWORD
     int fd;
 
     if(tcpNotUdp) {     // TCP connection
-        fd = socket(AF_INET, SOCK_STREAM, 0);
+        fd = socket(AF_INET, SOCK_STREAM | SOCK_CLOEXEC, 0);
     } else {            // UDP connection
-        fd = socket(AF_INET, SOCK_DGRAM, 0);
+        fd = socket(AF_INET, SOCK_DGRAM | SOCK_CLOEXEC, 0);
     }
 
     if(fd < 0) {        // failed? quit
@@ -803,7 +803,7 @@ void NetAdapter::updateCons_passive(int i)
         addrSize = sizeof(sockaddr);
         memset(&remoteAddress, 0, addrSize);
 
-        int fd = accept(nc->listenFd, (struct sockaddr*) &remoteAddress, &addrSize);    // try to accept
+        int fd = accept4(nc->listenFd, (struct sockaddr*) &remoteAddress, &addrSize, SOCK_CLOEXEC); // try to accept
 
         if(fd == -1 && (errno == EAGAIN || errno == EWOULDBLOCK)) {         // failed, because nothing waiting? quit
             return;
